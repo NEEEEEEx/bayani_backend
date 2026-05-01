@@ -21,78 +21,83 @@
   <!--[![Backers on Open Collective](https://opencollective.com/nest/backers/badge.svg)](https://opencollective.com/nest#backer)
   [![Sponsors on Open Collective](https://opencollective.com/nest/sponsors/badge.svg)](https://opencollective.com/nest#sponsor)-->
 
-## Description
+## Bayani Backend
 
-[Nest](https://github.com/nestjs/nest) framework TypeScript starter repository.
+A NestJS backend project with Prisma, JWT authentication, Google OAuth support, and OpenRouter integration.
 
-## Project setup
+## Prerequisites
 
-```bash
-$ npm install
-```
+- Node.js 20+ installed
+- npm installed
+- PostgreSQL running locally or accessible through `DATABASE_URL`
 
-## Compile and run the project
+## Setup
 
-```bash
-# development
-$ npm run start
-
-# watch mode
-$ npm run start:dev
-
-# production mode
-$ npm run start:prod
-```
-
-## Run tests
+1. Install dependencies:
 
 ```bash
-# unit tests
-$ npm run test
-
-# e2e tests
-$ npm run test:e2e
-
-# test coverage
-$ npm run test:cov
+npm install
 ```
 
-## Deployment
+2. Copy environment variables from the example file:
 
-When you're ready to deploy your NestJS application to production, there are some key steps you can take to ensure it runs as efficiently as possible. Check out the [deployment documentation](https://docs.nestjs.com/deployment) for more information.
-
-If you are looking for a cloud-based platform to deploy your NestJS application, check out [Mau](https://mau.nestjs.com), our official platform for deploying NestJS applications on AWS. Mau makes deployment straightforward and fast, requiring just a few simple steps:
+- macOS / Linux / Git Bash:
 
 ```bash
-$ npm install -g @nestjs/mau
-$ mau deploy
+cp .env.example .env
 ```
 
-With Mau, you can deploy your application in just a few clicks, allowing you to focus on building features rather than managing infrastructure.
+- PowerShell:
 
-## Resources
+```powershell
+Copy-Item .env.example .env
+```
 
-Check out a few resources that may come in handy when working with NestJS:
+3. Update `.env` with your local values:
 
-- Visit the [NestJS Documentation](https://docs.nestjs.com) to learn more about the framework.
-- For questions and support, please visit our [Discord channel](https://discord.gg/G7Qnnhy).
-- To dive deeper and get more hands-on experience, check out our official video [courses](https://courses.nestjs.com/).
-- Deploy your application to AWS with the help of [NestJS Mau](https://mau.nestjs.com) in just a few clicks.
-- Visualize your application graph and interact with the NestJS application in real-time using [NestJS Devtools](https://devtools.nestjs.com).
-- Need help with your project (part-time to full-time)? Check out our official [enterprise support](https://enterprise.nestjs.com).
-- To stay in the loop and get updates, follow us on [X](https://x.com/nestframework) and [LinkedIn](https://linkedin.com/company/nestjs).
-- Looking for a job, or have a job to offer? Check out our official [Jobs board](https://jobs.nestjs.com).
+- `DATABASE_URL`
+- `JWT_ACCESS_SECRET`
+- `JWT_REFRESH_SECRET`
+- `GOOGLE_OAUTH_CLIENT_ID`
+- `OPENROUTER_API_KEY`
 
-## Support
+4. Run the app in development mode:
 
-Nest is an MIT-licensed open source project. It can grow thanks to the sponsors and support by the amazing backers. If you'd like to join them, please [read more here](https://docs.nestjs.com/support).
+```bash
+npm run start:dev
+```
 
-## Stay in touch
+## Environment variables
 
-- Author - [Kamil Myśliwiec](https://twitter.com/kammysliwiec)
-- Website - [https://nestjs.com](https://nestjs.com/)
-- Twitter - [@nestframework](https://twitter.com/nestframework)
+Use `.env.example` as a template. Required values are:
+
+- `NODE_ENV` — `development`, `production`, or `test`
+- `PORT` — HTTP port
+- `DATABASE_URL` — PostgreSQL connection URL
+- `JWT_ACCESS_SECRET` — secret key for access tokens
+- `JWT_REFRESH_SECRET` — secret key for refresh tokens
+- `JWT_ACCESS_TTL` — access token lifetime (for example `15m`)
+- `JWT_REFRESH_TTL` — refresh token lifetime (for example `7d`)
+- `GOOGLE_OAUTH_CLIENT_ID` — Google OAuth client ID
+- `OPENROUTER_API_KEY` — OpenRouter API key
+
+## Scripts
+
+```bash
+npm run start        # run the app
+npm run start:dev    # run in watch mode
+npm run build        # compile TypeScript
+npm run lint         # lint the source
+npm run test         # run unit tests
+npm run test:e2e     # run end-to-end tests
+npm run test:cov     # run test coverage
+```
+
+## Notes
+
+- `.env` is ignored by git, so local secret values stay safe.
+- If you need to update the database schema, use Prisma migration commands.
 
 ## License
 
-Nest is [MIT licensed](https://github.com/nestjs/nest/blob/master/LICENSE).
+This repository is private and can be configured for your own project.

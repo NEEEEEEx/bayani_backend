@@ -5,13 +5,13 @@ import helmet from 'helmet';
 
 async function bootstrap() {
   const app = await NestFactory.create(AppModule);
-  
+
   app.use(helmet());
   app.enableCors();
-  
+
   // Register Zod validation pipe globally
   app.useGlobalPipes(new ZodValidationPipe());
-  
-  await app.listen(3000);
+
+  await app.listen(3000, '0.0.0.0');
 }
 bootstrap();
