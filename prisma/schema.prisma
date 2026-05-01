@@ -1,0 +1,97 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum AuthProvider {
+  EMAIL
+  GOOGLE
+}
+
+enum DevicePlatform {
+  IOS
+  ANDROID
+}
+
+model User {
+  id             String       @id @default(uuid())
+  email          String       @unique
+  name           String
+  passwordHash   String?
+  provider       AuthProvider @default(EMAIL)
+  providerId     String?
+  emailVerified  Boolean      @default(false)
+
+  refreshTokens  RefreshToken[]
+  devices        Device[]
+  mashups        Mashup[]
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@unique([provider, providerId])
+  @@index([email])
+}
+
+model RefreshToken {
+  id        String    @id @default(uuid())
+  userId    String
+  user      User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  tokenHash String    @unique
+  expiresAt DateTime
+  revokedAt DateTime?
+  userAgent String?
+  ipAddress String?
+  createdAt DateTime  @default(now())
+
+  @@index([userId])
+}
+
+model Device {
+  id         String         @id @default(uuid())
+  userId     String
+  user       User           @relation(fields: [userId], references: [id], onDelete: Cascade)
+  fcmToken   String         @unique
+  platform   DevicePlatform
+  appVersion String?
+  lastSeenAt DateTime       @default(now())
+  createdAt  DateTime       @default(now())
+  updatedAt  DateTime       @updatedAt
+
+  @@index([userId])
+}
+
+model Hero {
+  id          String   @id @default(uuid())
+  name        String
+  mbtiType    String
+  biography   String?
+  imageUrl    String?
+  
+  mashups     Mashup[]
+
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  @@index([mbtiType])
+}
+
+model Mashup {
+  id          String   @id @default(uuid())
+  userId      String
+  heroId      String
+  imageUrl    String
+  promptUsed  String?
+  
+  user        User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  hero        Hero     @relation(fields: [heroId], references: [id], onDelete: Cascade)
+
+  createdAt   DateTime @default(now())
+
+  @@index([userId])
+  @@index([heroId])
+}
