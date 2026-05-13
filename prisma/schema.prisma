@@ -80,17 +80,24 @@ model Hero {
   @@index([mbtiType])
 }
 
+enum MashupStatus {
+  PENDING
+  COMPLETED
+  FAILED
+}
+
 model Mashup {
-  id          String   @id @default(uuid())
+  id          String       @id @default(uuid())
   userId      String
   heroId      String
-  imageUrl    String
+  imageUrl    String?
   promptUsed  String?
+  status      MashupStatus @default(PENDING)
   
-  user        User     @relation(fields: [userId], references: [id], onDelete: Cascade)
-  hero        Hero     @relation(fields: [heroId], references: [id], onDelete: Cascade)
+  user        User         @relation(fields: [userId], references: [id], onDelete: Cascade)
+  hero        Hero         @relation(fields: [heroId], references: [id], onDelete: Cascade)
 
-  createdAt   DateTime @default(now())
+  createdAt   DateTime     @default(now())
 
   @@index([userId])
   @@index([heroId])

@@ -59,7 +59,7 @@ Copy-Item .env.example .env
 - `JWT_ACCESS_SECRET`
 - `JWT_REFRESH_SECRET`
 - `GOOGLE_OAUTH_CLIENT_ID`
-- `OPENROUTER_API_KEY`
+- `GEMINI_API_KEY`
 
 4. Run the app in development mode:
 
@@ -79,7 +79,7 @@ Use `.env.example` as a template. Required values are:
 - `JWT_ACCESS_TTL` — access token lifetime (for example `15m`)
 - `JWT_REFRESH_TTL` — refresh token lifetime (for example `7d`)
 - `GOOGLE_OAUTH_CLIENT_ID` — Google OAuth client ID
-- `OPENROUTER_API_KEY` — OpenRouter API key
+- `GEMINI_API_KEY` — Gemini API key
 
 ## Scripts
 

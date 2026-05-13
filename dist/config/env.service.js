@@ -45,9 +45,14 @@ let EnvService = class EnvService {
             googleClientId: this.get('GOOGLE_OAUTH_CLIENT_ID'),
         };
     }
-    get openRouter() {
+    get gemini() {
         return {
-            apiKey: this.get('OPENROUTER_API_KEY'),
+            apiKey: this.get('GEMINI_API_KEY'),
+        };
+    }
+    get comfyUI() {
+        return {
+            url: this.get('COMFYUI_URL'),
         };
     }
 };

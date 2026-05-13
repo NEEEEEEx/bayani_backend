@@ -1,9 +1,20 @@
 import { ConfigService } from '@nestjs/config';
-import type { Env } from './env.schema';
+import { EnvConfig } from './env.schema';
 export declare class EnvService {
     private readonly config;
-    constructor(config: ConfigService<Env, true>);
-    private get;
+    constructor(config: ConfigService<EnvConfig, true>);
+    get<T extends keyof EnvConfig>(key: T): import("@nestjs/config").PathValue<{
+        NODE_ENV: "development" | "production" | "test";
+        PORT: number;
+        DATABASE_URL: string;
+        JWT_ACCESS_SECRET: string;
+        JWT_REFRESH_SECRET: string;
+        JWT_ACCESS_TTL: string;
+        JWT_REFRESH_TTL: string;
+        GOOGLE_OAUTH_CLIENT_ID: string;
+        COMFYUI_URL: string;
+        GEMINI_API_KEY?: string | undefined;
+    }, T>;
     get nodeEnv(): "development" | "production" | "test";
     get isProduction(): boolean;
     get port(): number;
@@ -17,7 +28,10 @@ export declare class EnvService {
     get oauth(): {
         googleClientId: string;
     };
-    get openRouter(): {
-        apiKey: string;
+    get gemini(): {
+        apiKey: string | undefined;
+    };
+    get comfyUI(): {
+        url: string;
     };
 }

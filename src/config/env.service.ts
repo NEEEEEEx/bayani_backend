@@ -1,12 +1,12 @@
 import { Injectable } from '@nestjs/common';
 import { ConfigService } from '@nestjs/config';
-import type { Env } from './env.schema';
+import { EnvConfig } from './env.schema';
 
 @Injectable()
 export class EnvService {
-  constructor(private readonly config: ConfigService<Env, true>) {}
+  constructor(private readonly config: ConfigService<EnvConfig, true>) { }
 
-  private get<K extends keyof Env>(key: K): Env[K] {
+  get<T extends keyof EnvConfig>(key: T) {
     return this.config.get(key, { infer: true });
   }
 
@@ -41,9 +41,16 @@ export class EnvService {
     };
   }
 
-  get openRouter() {
+  // Replaced openRouter with gemini
+  get gemini() {
     return {
-      apiKey: this.get('OPENROUTER_API_KEY'),
+      apiKey: this.get('GEMINI_API_KEY'),
+    };
+  }
+
+  get comfyUI() {
+    return {
+      url: this.get('COMFYUI_URL'),
     };
   }
 }

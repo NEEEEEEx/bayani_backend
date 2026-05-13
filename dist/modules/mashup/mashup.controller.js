@@ -20,11 +20,24 @@ let MashupController = class MashupController {
     constructor(mashupService) {
         this.mashupService = mashupService;
     }
+    async getMashup(id) {
+        return this.mashupService.getMashup(id);
+    }
     async generateMashup(userId, heroId, base64Photo) {
         return this.mashupService.generateMashup(userId, heroId, base64Photo);
     }
+    async generateRizalMashup(userId, base64Photo) {
+        return this.mashupService.generateRizalMashup(userId, base64Photo);
+    }
 };
 exports.MashupController = MashupController;
+__decorate([
+    (0, common_1.Get)(':id'),
+    __param(0, (0, common_1.Param)('id')),
+    __metadata("design:type", Function),
+    __metadata("design:paramtypes", [String]),
+    __metadata("design:returntype", Promise)
+], MashupController.prototype, "getMashup", null);
 __decorate([
     (0, common_1.Post)('generate'),
     __param(0, (0, common_1.Body)('userId')),
@@ -34,6 +47,14 @@ __decorate([
     __metadata("design:paramtypes", [String, String, String]),
     __metadata("design:returntype", Promise)
 ], MashupController.prototype, "generateMashup", null);
+__decorate([
+    (0, common_1.Post)('generate-rizal'),
+    __param(0, (0, common_1.Body)('userId')),
+    __param(1, (0, common_1.Body)('base64Photo')),
+    __metadata("design:type", Function),
+    __metadata("design:paramtypes", [String, String]),
+    __metadata("design:returntype", Promise)
+], MashupController.prototype, "generateRizalMashup", null);
 exports.MashupController = MashupController = __decorate([
     (0, common_1.Controller)('mashup'),
     __metadata("design:paramtypes", [mashup_service_1.MashupService])

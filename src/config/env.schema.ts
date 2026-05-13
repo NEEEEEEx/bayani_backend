@@ -9,10 +9,11 @@ export const envSchema = z.object({
   JWT_ACCESS_TTL: z.string().default('15m'),
   JWT_REFRESH_TTL: z.string().default('7d'),
   GOOGLE_OAUTH_CLIENT_ID: z.string().min(1),
-  OPENROUTER_API_KEY: z.string().min(1),
+  GEMINI_API_KEY: z.string().optional(), // Kept optional just in case
+  COMFYUI_URL: z.string().url().default('http://127.0.0.1:8188'),
 });
 
-export type Env = z.infer<typeof envSchema>;
+export type EnvConfig = z.infer<typeof envSchema>;
 
 export function validateEnv(config: Record<string, unknown>) {
   const result = envSchema.safeParse(config);
