@@ -15,6 +15,8 @@ async function bootstrap() {
   // Register Zod validation pipe globally
   app.useGlobalPipes(new ZodValidationPipe());
 
+  app.setGlobalPrefix('api');
+
   await app.listen(3000, '0.0.0.0');
 }
 bootstrap();

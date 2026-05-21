@@ -4,14 +4,15 @@ export declare class MashupController {
     constructor(mashupService: MashupService);
     getMashup(id: string): Promise<{
         id: string;
-        createdAt: Date;
         userId: string;
-        imageUrl: string | null;
         heroId: string;
+        imageUrl: string | null;
         promptUsed: string | null;
         status: import(".prisma/client").$Enums.MashupStatus;
+        createdAt: Date;
+        heroKey: string;
     }>;
-    generateMashup(userId: string, heroId: string, base64Photo: string): Promise<{
+    generateMashup(userId: string, base64Photo: string, heroId?: string, heroScores?: Record<string, number>): Promise<{
         id: string;
         createdAt: Date;
         userId: string;

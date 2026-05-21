@@ -9,13 +9,14 @@ Object.defineProperty(exports, "__esModule", { value: true });
 exports.HeroesModule = void 0;
 const common_1 = require("@nestjs/common");
 const heroes_controller_1 = require("./heroes.controller");
+const assessment_controller_1 = require("./assessment.controller");
 const heroes_service_1 = require("./heroes.service");
 let HeroesModule = class HeroesModule {
 };
 exports.HeroesModule = HeroesModule;
 exports.HeroesModule = HeroesModule = __decorate([
     (0, common_1.Module)({
-        controllers: [heroes_controller_1.HeroesController],
+        controllers: [heroes_controller_1.HeroesController, assessment_controller_1.AssessmentController],
         providers: [heroes_service_1.HeroesService]
     })
 ], HeroesModule);

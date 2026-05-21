@@ -48,6 +48,12 @@ export class EnvService {
     };
   }
 
+  get openRouter() {
+    return {
+      apiKey: this.get('OPENROUTER_API_KEY'),
+    };
+  }
+
   get comfyUI() {
     return {
       url: this.get('COMFYUI_URL'),

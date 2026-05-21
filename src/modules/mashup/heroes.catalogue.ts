@@ -1,0 +1,261 @@
+export interface HeroCatalogueItem {
+  name: string;
+  mbtiType: string;
+  biography: string;
+  visualDescription: string;
+}
+
+export const HERO_CATALOGUE: Record<string, HeroCatalogueItem> = {
+  jose_rizal: {
+    name: 'Jose Rizal',
+    mbtiType: 'INFJ',
+    biography: 'National hero of the Philippines. An intellectual, writer, and doctor who advocated for peaceful colonial reforms using his literary works.',
+    visualDescription: 'A distinguished 19th-century Filipino scholar with short, neat dark hair swept to the side. He is wearing a dark Victorian-era wool overcoat with a high collar, white shirt, and black tie. Intellectual, calm expression, standing in a classic 19th-century Spanish colonial library filled with old leather-bound books.',
+  },
+  andres_bonifacio: {
+    name: 'Andres Bonifacio',
+    mbtiType: 'ENFJ',
+    biography: 'The Father of the Philippine Revolution and Supremo of the Katipunan. A charismatic leader of the masses who advocated for immediate independence.',
+    visualDescription: 'A passionate and powerful Filipino revolutionary leader with intense eyes and slicked-back dark hair. He is wearing a traditional white collarless shirt (camisa de chino) with a red neckerchief tied around his collar. Strong, determined expression, standing outdoors amidst a crowd of Katipuneros holding torches under a starry night sky.',
+  },
+  gen_antonio_luna: {
+    name: 'Gen. Antonio Luna',
+    mbtiType: 'ENTJ',
+    biography: 'A highly disciplined and brilliant Filipino general, scientist, and strategist during the Philippine-American War.',
+    visualDescription: 'An intense, highly disciplined Filipino military general with a prominent mustache and sharp, focused eyes. He is wearing a dark blue-grey revolutionary army uniform with gold epaulets and a buttoned collar. Fierce, commanding expression, standing in a late 19th-century military barracks.',
+  },
+  apolinario_mabini: {
+    name: 'Apolinario Mabini',
+    mbtiType: 'INTJ',
+    biography: 'The "Brains of the Revolution" and the first Prime Minister of the Philippines, who advised Aguinaldo and drafted the constitution.',
+    visualDescription: 'A thoughtful, contemplative Filipino statesman with a thin, intelligent face. He is wearing a traditional light-colored barong tagalog made of pine fabric. He is seated in a wooden wicker chair, surrounded by parchment papers and inkwells, looking calm and deeply analytical.',
+  },
+  marcelo_del_pilar: {
+    name: 'Marcelo del Pilar',
+    mbtiType: 'ENTP',
+    biography: 'A prominent writer, lawyer, and journalist of the Propaganda Movement, editor-in-chief of La Solidaridad.',
+    visualDescription: 'A brilliant 19th-century Filipino lawyer and writer with slicked-back dark hair and a neat mustache. He is wearing a black European suit jacket with a white collar. Intense, critical eyes, holding a fountain pen and a printed newspaper, standing in a colonial printing press room.',
+  },
+  graciano_lopez_jaena: {
+    name: 'Graciano Lopez Jaena',
+    mbtiType: 'ENFP',
+    biography: 'A great orator, writer, and journalist, who founded La Solidaridad to expose colonial abuses.',
+    visualDescription: 'An expressive and passionate Filipino orator with dynamic eyes and wavy dark hair. He is wearing a dark, elegant 19th-century Spanish colonial coat with a white cravat. Expressive gesture, as if passionately speaking, standing in front of a colonial town square balcony.',
+  },
+  emilio_jacinto: {
+    name: 'Emilio Jacinto',
+    mbtiType: 'INFP',
+    biography: 'The "Brains of the Katipunan", writer of the Kartilya, and closest advisor to Andres Bonifacio.',
+    visualDescription: 'A very young, highly intelligent Filipino revolutionary thinker with smooth features and bright, idealistic eyes. He is wearing a simple white camisa de chino with a red cloth waist sash. Standing in a dense bamboo forest hideout, holding a revolutionary handbook.',
+  },
+  gen_gregorio_del_pilar: {
+    name: 'Gen. Gregorio del Pilar',
+    mbtiType: 'ESFP',
+    biography: 'The "Boy General" and hero of Tirad Pass, who fought a heroic rear-guard action to cover Aguinaldo\'s retreat.',
+    visualDescription: 'A handsome and very young Filipino general, with a clean-shaven face and brave, determined eyes. He is wearing an elegant dark blue Spanish-style officer\'s uniform with a gold collar. Mounted on a white horse, looking out over a rugged mountain pass (Tirad Pass) with clear blue skies.',
+  },
+  gen_emilio_aguinaldo: {
+    name: 'Gen. Emilio Aguinaldo',
+    mbtiType: 'ESTJ',
+    biography: 'The first President of the Philippines, who officially declared Philippine independence from Spain in 1898.',
+    visualDescription: 'A pragmatic Filipino leader and general with a flat-top brush-cut hairstyle and a firm, serious face. He is wearing a light-grey high-collar military uniform with gold trim. Confident posture, standing in the balcony of an elegant ancestral house, with the early Philippine flag in the background.',
+  },
+  gabriela_silang: {
+    name: 'Gabriela Silang',
+    mbtiType: 'ESTJ',
+    biography: 'The brave revolutionary leader who took command of the Ilocano rebel forces after the assassination of her husband, Diego Silang.',
+    visualDescription: 'A fierce and brave Filipina warrior queen with determined eyes and long dark hair tied back. She is wearing a traditional 18th-century Ilocano native blouse, holding a bolo knife high in her hand. Standing outdoors on a rugged hillside under cloudy skies, looking courageous and resolute.',
+  },
+  diego_silang: {
+    name: 'Diego Silang',
+    mbtiType: 'ESTP',
+    biography: 'An 18th-century Ilocano revolutionary leader who formed alliances and rebelled against Spanish colonial rule.',
+    visualDescription: 'A bold 18th-century Filipino rebel leader with long, flowing dark hair and a tanned, athletic build. He is wearing a native woven vest and traditional waist cloth. Standing in a forest clearing in Ilocos, holding a spear and looking out with a defiant, rebellious expression.',
+  },
+  melchora_aquino: {
+    name: 'Melchora Aquino',
+    mbtiType: 'ISFJ',
+    biography: 'Known as "Tandang Sora" and the "Mother of the Revolution" for providing shelter, medicine, and food to Katipuneros.',
+    visualDescription: 'A respected, motherly elderly Filipina woman (Tandang Sora) with a kind, wrinkled face and white hair pulled back. She is wearing a traditional 19th-century grey baro\'t saya with a checkered shawl over her shoulders. Standing near a rustic bamboo hut, tending to injured Katipunan fighters.',
+  },
+  gregoria_de_jesus: {
+    name: 'Gregoria de Jesus',
+    mbtiType: 'ISFJ',
+    biography: 'The "Lakambini of the Katipunan" and wife of Andres Bonifacio. She was a courageous keeper of revolutionary documents.',
+    visualDescription: 'A strong and beautiful Filipina revolutionary lady (Lakambini of the Katipunan) with long dark hair styled in an elegant traditional updo. She is wearing a white baro\'t saya blouse with a red ribbon. Proud, steadfast expression, standing in a colonial ancestral house, holding historical revolutionary documents.',
+  },
+  lapu_lapu: {
+    name: 'Lapu-Lapu',
+    mbtiType: 'ISTP',
+    biography: 'The chieftain of Mactan who defeated Portuguese explorer Ferdinand Magellan, widely regarded as the first national hero.',
+    visualDescription: 'A legendary pre-colonial Filipino chieftain with a strong, muscular, tanned body adorned with tribal tattoos. He has long black hair and a fierce, warrior countenance. He is wearing a red native headband, a gold collar, and carrying a large wooden shield and a kampilan sword, standing on a sandy tropical beach at sunrise.',
+  },
+  juan_luna: {
+    name: 'Juan Luna',
+    mbtiType: 'ISFP',
+    biography: 'A world-renowned 19th-century Filipino painter and activist, famous for his masterpiece Spoliarium.',
+    visualDescription: 'A passionate 19th-century Filipino painter with longish dark hair and a full mustache and beard. He is wearing a dark painter\'s smock over a white collar. Holding a wooden artist\'s palette and a paintbrush, standing in a large European art studio with large oil paintings in progress.',
+  },
+  epifanio_de_los_santos: {
+    name: 'Epifanio de los Santos',
+    mbtiType: 'INTJ',
+    biography: 'An intellectual scholar, writer, and historian who preserved valuable archives of the Philippine revolution.',
+    visualDescription: 'An intellectual 20th-century Filipino scholar and historian with thin-rimmed spectacles and short, neat dark hair. He is wearing an early 1900s beige linen suit with a tie. Standing in an archives room surrounded by piles of historical manuscripts and old books.',
+  },
+  mariano_ponce: {
+    name: 'Mariano Ponce',
+    mbtiType: 'INFJ',
+    biography: 'A quiet propagandist, physician, and diplomat who secured weapons and international support for the republic.',
+    visualDescription: 'A quiet and diplomatic 19th-century Filipino physician and writer with neat hair and a mustache. He is wearing a formal dark European suit and tie. Standing in a Spanish colonial study room next to a globe, looking calm and strategic.',
+  },
+  felipe_agoncillo: {
+    name: 'Felipe Agoncillo',
+    mbtiType: 'ISTJ',
+    biography: 'The first Filipino diplomat who represented the new republic abroad to secure recognition of independence.',
+    visualDescription: 'An elegant and precise Filipino diplomat with spectacles and a neat mustache. He is wearing a formal black tailcoat with a white shirt and bowtie. Holding a diplomatic scroll, standing in a grand European neoclassical embassy hall.',
+  },
+  rafael_palma: {
+    name: 'Rafael Palma',
+    mbtiType: 'INFP',
+    biography: 'A distinguished writer, senator, and educator who served as the president of the University of the Philippines.',
+    visualDescription: 'A distinguished Filipino educator and senator with neat, short dark hair. He is wearing a formal cream-colored linen suit with a black tie. Standing in front of a colonial university building with a graduation cap on a desk.',
+  },
+  panday_pira: {
+    name: 'Panday Pira',
+    mbtiType: 'ISTP',
+    biography: 'A legendary Muslim metalsmith who crafted the cannons used by Rajah Sulayman to defend Manila.',
+    visualDescription: 'A strong, skilled pre-colonial Filipino metalsmith and cannon maker with a muscular build and a soot-stained face. He is wearing a simple native waist wrap. Standing in a glowing blacksmith forge with sparks flying, holding a hammer over a red-hot bronze cannon.',
+  },
+  leona_florentino: {
+    name: 'Leona Florentino',
+    mbtiType: 'INFP',
+    biography: 'A brilliant pre-revolutionary Filipina poet who is widely considered the mother of Philippine women\'s literature.',
+    visualDescription: 'A sensitive and artistic 19th-century Filipina poetess with a graceful appearance and long hair in a traditional bun. She is wearing an elegant cream-colored Ilocano lace baro\'t saya. Holding a feather quill pen and parchment paper, sitting by a wooden window overlooking a colonial garden.',
+  },
+  francisco_baltazar: {
+    name: 'Francisco Baltazar',
+    mbtiType: 'INFP',
+    biography: 'The legendary poet and author of Florante at Laura, widely known by his pen name Balagtas.',
+    visualDescription: 'A legendary 19th-century Filipino poet (Balagtas) with a thoughtful, creative expression. He is wearing a simple cream-colored native shirt. Sitting under a shady mango tree, writing in a leather-bound journal with a quill pen, looking deeply inspired.',
+  },
+  trinidad_tecson: {
+    name: 'Trinidad Tecson',
+    mbtiType: 'ESTP',
+    biography: 'The "Mother of Biak-na-Bato" who fought courageously on the battlefields and organized healthcare for soldiers.',
+    visualDescription: 'A fearless Filipina warrior woman (Mother of Biak-na-Bato) with a resolute face and dark hair pulled back. She is wearing a rugged white camisa blouse and a red revolutionary sash. Standing in a makeshift battlefield hospital, looking protective and courageous.',
+  },
+  artemio_ricarte: {
+    name: 'Artemio Ricarte',
+    mbtiType: 'ISTJ',
+    biography: 'A revolutionary general who famously refused to pledge allegiance to the United States after the war.',
+    visualDescription: 'A fierce and unyielding Filipino general with a tough, commanding expression and a clean-shaven head. He is wearing a dark green high-collared military uniform. Standing outdoors in a tropical jungle camp, looking defiantly resolute.',
+  },
+  isabelo_de_los_reyes: {
+    name: 'Isabelo de los Reyes',
+    mbtiType: 'ENTP',
+    biography: 'A writer, publisher, and activist who co-founded the Philippine Independent Church and labor unions.',
+    visualDescription: 'A passionate 19th-century Filipino publisher and labor leader with intense, critical eyes. He is wearing a vintage dark suit. Standing in a bustling printing house, holding a printed pamphlet, surrounded by printing presses.',
+  },
+  jose_burgos: {
+    name: 'Fr. Jose Burgos',
+    mbtiType: 'INFJ',
+    biography: 'One of the three GomBurZa martyr priests, who advocated for ecclesiastical reforms and native equality.',
+    visualDescription: 'A young and courageous Filipino reformist priest with a peaceful, pious face and neat dark hair. He is wearing traditional black Catholic clerical vestments with a white collar. Holding a holy bible close to his chest, standing inside a grand Spanish colonial church.',
+  },
+  mariano_gomez: {
+    name: 'Fr. Mariano Gomez',
+    mbtiType: 'ISFJ',
+    biography: 'An elderly reformist priest and martyr of the GomBurZa trio, known for his moral leadership and service to the poor.',
+    visualDescription: 'A serene, elderly Filipino martyr priest with a wise, kind face and white hair. He is wearing dark Catholic clerical robes. Standing inside a historic stone church altar, looking peaceful and deeply spiritual.',
+  },
+  jacinto_zamora: {
+    name: 'Fr. Jacinto Zamora',
+    mbtiType: 'INFP',
+    biography: 'A patriotic priest and martyr of the GomBurZa trio, executed by Spanish authorities in 1872.',
+    visualDescription: 'A passionate and youthful Filipino martyr priest with deep, expressive eyes. He is wearing black clerical robes with a white collar. Looking out towards a soft light, standing in a quiet Spanish colonial chapel.',
+  },
+  rajah_sulayman: {
+    name: 'Rajah Sulayman',
+    mbtiType: 'ESTP',
+    biography: 'The brave Muslim ruler of Manila who fought fiercely against Spanish conquistador Miguel Lopez de Legazpi.',
+    visualDescription: 'A fierce and young pre-colonial Muslim chieftain of Manila with a strong, warrior posture. He is wearing a gold-trimmed red turban, native body armor, and holding a traditional kris sword, standing on a wooden fortress wall overlooking Manila Bay.',
+  },
+  lakandula: {
+    name: 'Lakandula',
+    mbtiType: 'INFJ',
+    biography: 'The peaceful Lakan (ruler) of Tondo who sought to protect his people through diplomacy.',
+    visualDescription: 'A wise, elderly pre-colonial ruler of Tondo with a gentle, noble face and long grey hair. He is wearing a traditional blue native robe and gold bracelets. Standing in a native wooden palace hall, holding a peace scroll.',
+  },
+  leonor_rivera: {
+    name: 'Leonor Rivera',
+    mbtiType: 'ISFJ',
+    biography: 'The childhood sweetheart and muse of Jose Rizal, immortalized as Maria Clara in his novels.',
+    visualDescription: 'A gentle and beautiful 19th-century Filipina lady with soft, expressive eyes and long dark hair flowing down. She is wearing a delicate white lace baro\'t saya blouse. Seated by a grand piano in a colonial parlor, holding a small locket.',
+  },
+  marcela_agoncillo: {
+    name: 'Marcela Agoncillo',
+    mbtiType: 'ISFJ',
+    biography: 'Best known for sewing the first official flag of the Philippines in Hong Kong during the revolution.',
+    visualDescription: 'A refined and patriotic 19th-century Filipina lady with a calm, focused face. She is wearing a traditional cream-colored baro\'t saya. Seated at a wooden table in an ancestral house, carefully sewing the first Philippine flag with red, blue, and white fabric.',
+  },
+  galicano_apacible: {
+    name: 'Galicano Apacible',
+    mbtiType: 'INTJ',
+    biography: 'A doctor and reformist who co-founded the propaganda organization La Solidaridad.',
+    visualDescription: 'A brilliant 19th-century Filipino physician and diplomat with neat, slicked hair and wire spectacles. He is wearing a dark European three-piece suit. Standing in a Spanish colonial study room next to a bookshelf, holding a medical journal.',
+  },
+  jose_ma_panganiban: {
+    name: 'Jose Ma. Panganiban',
+    mbtiType: 'INFP',
+    biography: 'A brilliant writer, translator, and propagandist known for his sharp intellect and patriotic essays.',
+    visualDescription: 'An intense and patriotic 19th-century Filipino writer and poet with deep, melancholic eyes. He is wearing a classic dark suit coat. Holding a pen over a sheet of writing paper, standing in front of a colonial study desk.',
+  },
+  pedro_paterno: {
+    name: 'Pedro Paterno',
+    mbtiType: 'ENTP',
+    biography: 'A writer and diplomat who negotiated the Pact of Biak-na-Bato between Spain and revolutionary forces.',
+    visualDescription: 'An elegant 19th-century Filipino diplomat and scholar with slicked hair. He is wearing a high-quality black tailcoat and holding a walking cane. Standing in a luxurious colonial mansion ballroom.',
+  },
+  marina_dizon: {
+    name: 'Marina Dizon',
+    mbtiType: 'ISFJ',
+    biography: 'A brave Katipunera who led the women\'s chapter of the Katipunan, keeping the organization\'s records safe.',
+    visualDescription: 'A dedicated and brave Filipina Katipunera with a focused, serious expression. She is wearing a simple traditional native blouse with a red neck scarf. Standing in a secret dimly lit meeting room, holding a secret ledger.',
+  },
+  agueda_esteban: {
+    mbtiType: 'ISFJ',
+    name: 'Agueda Esteban',
+    biography: 'A revolutionary woman who performed dangerous tasks, smuggling war materials and messages for the Katipunan.',
+    visualDescription: 'A compassionate and brave Filipina revolutionary woman with long black hair. She is wearing a practical grey baro\'t saya blouse. Standing in a tropical forest trail, carrying a basket of supplies and looking out carefully.',
+  },
+  francisco_dagohoy: {
+    name: 'Francisco Dagohoy',
+    mbtiType: 'ISTP',
+    biography: 'Led the longest rebellion in Philippine history, lasting for 85 years in Bohol against Spanish rule.',
+    visualDescription: 'A rugged and defiant 18th-century Boholano rebel leader with a tanned, muscular build and long black hair tied in a band. He is wearing native body armor and a woven sash, standing on a high rocky cliff in Bohol, overlooking a vast tropical valley.',
+  },
+  teresa_magbanua: {
+    name: 'Teresa Magbanua',
+    mbtiType: 'ESTP',
+    biography: 'Known as the "Visayan Joan of Arc", she was a brave general who fought in the revolution and the war.',
+    visualDescription: 'A pioneering and courageous Filipina military leader (Joan of Arc of the Visayas) with a confident smile. She is wearing a custom khaki military uniform and a wide-brimmed hat. Mounted on a horse, holding a pistol, looking out across a Visayan sugar field.',
+  },
+  fernando_guerrero: {
+    name: 'Fernando Ma. Guerrero',
+    mbtiType: 'INFP',
+    biography: 'A poet, journalist, and lawyer who expressed patriotic fervor through Spanish poetry.',
+    visualDescription: 'An artistic 20th-century Filipino poet and journalist with soft, creative eyes and neat hair. He is wearing a light linen jacket. Standing by a vintage printing machine, holding a sheet of newsprint, looking inspired.',
+  },
+  jose_palma: {
+    name: 'Jose Palma',
+    mbtiType: 'INFP',
+    biography: 'A writer and Katipunero who wrote the lyrics of the Philippine national anthem, Filipinas.',
+    visualDescription: 'A creative 19th-century Filipino poet and soldier with expressive, musical eyes. He is wearing a simple white Katipunan shirt. Standing in a military camp at dusk, holding a notepad and writing a patriotic poem.',
+  },
+  julian_felipe: {
+    name: 'Julian Felipe',
+    mbtiType: 'ISFP',
+    biography: 'The composer of the music of the Philippine national anthem, Lupang Hinirang.',
+    visualDescription: 'A brilliant 19th-century Filipino composer with neat hair and a focused face. He is wearing a formal dark suit. Seated at a classical upright piano in a wooden salon, with sheet music titled \'Lupang Hinirang\' in front of him.',
+  },
+};

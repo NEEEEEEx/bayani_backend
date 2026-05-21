@@ -15,6 +15,7 @@ async function bootstrap() {
     app.use((0, express_1.json)({ limit: '50mb' }));
     app.use((0, express_1.urlencoded)({ extended: true, limit: '50mb' }));
     app.useGlobalPipes(new nestjs_zod_1.ZodValidationPipe());
+    app.setGlobalPrefix('api');
     await app.listen(3000, '0.0.0.0');
 }
 bootstrap();

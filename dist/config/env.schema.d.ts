@@ -13,6 +13,7 @@ export declare const envSchema: z.ZodObject<{
     JWT_REFRESH_TTL: z.ZodDefault<z.ZodString>;
     GOOGLE_OAUTH_CLIENT_ID: z.ZodString;
     GEMINI_API_KEY: z.ZodOptional<z.ZodString>;
+    OPENROUTER_API_KEY: z.ZodOptional<z.ZodString>;
     COMFYUI_URL: z.ZodDefault<z.ZodString>;
 }, z.core.$strip>;
 export type EnvConfig = z.infer<typeof envSchema>;
@@ -27,4 +28,5 @@ export declare function validateEnv(config: Record<string, unknown>): {
     GOOGLE_OAUTH_CLIENT_ID: string;
     COMFYUI_URL: string;
     GEMINI_API_KEY?: string | undefined;
+    OPENROUTER_API_KEY?: string | undefined;
 };

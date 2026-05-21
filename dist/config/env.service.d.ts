@@ -14,6 +14,7 @@ export declare class EnvService {
         GOOGLE_OAUTH_CLIENT_ID: string;
         COMFYUI_URL: string;
         GEMINI_API_KEY?: string | undefined;
+        OPENROUTER_API_KEY?: string | undefined;
     }, T>;
     get nodeEnv(): "development" | "production" | "test";
     get isProduction(): boolean;
@@ -29,6 +30,9 @@ export declare class EnvService {
         googleClientId: string;
     };
     get gemini(): {
+        apiKey: string | undefined;
+    };
+    get openRouter(): {
         apiKey: string | undefined;
     };
     get comfyUI(): {

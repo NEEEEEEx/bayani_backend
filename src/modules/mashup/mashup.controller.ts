@@ -13,10 +13,11 @@ export class MashupController {
   @Post('generate')
   async generateMashup(
     @Body('userId') userId: string,
-    @Body('heroId') heroId: string,
     @Body('base64Photo') base64Photo: string,
+    @Body('heroId') heroId?: string,
+    @Body('heroScores') heroScores?: Record<string, number>,
   ) {
-    return this.mashupService.generateMashup(userId, heroId, base64Photo);
+    return this.mashupService.generateMashupAndResolveHero(userId, base64Photo, heroId, heroScores);
   }
 
   @Post('generate-rizal')

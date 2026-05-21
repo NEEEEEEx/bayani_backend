@@ -13,6 +13,7 @@ exports.envSchema = zod_1.z.object({
     JWT_REFRESH_TTL: zod_1.z.string().default('7d'),
     GOOGLE_OAUTH_CLIENT_ID: zod_1.z.string().min(1),
     GEMINI_API_KEY: zod_1.z.string().optional(),
+    OPENROUTER_API_KEY: zod_1.z.string().optional(),
     COMFYUI_URL: zod_1.z.string().url().default('http://127.0.0.1:8188'),
 });
 function validateEnv(config) {

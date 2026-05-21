@@ -23,8 +23,8 @@ let MashupController = class MashupController {
     async getMashup(id) {
         return this.mashupService.getMashup(id);
     }
-    async generateMashup(userId, heroId, base64Photo) {
-        return this.mashupService.generateMashup(userId, heroId, base64Photo);
+    async generateMashup(userId, base64Photo, heroId, heroScores) {
+        return this.mashupService.generateMashupAndResolveHero(userId, base64Photo, heroId, heroScores);
     }
     async generateRizalMashup(userId, base64Photo) {
         return this.mashupService.generateRizalMashup(userId, base64Photo);
@@ -41,10 +41,11 @@ __decorate([
 __decorate([
     (0, common_1.Post)('generate'),
     __param(0, (0, common_1.Body)('userId')),
-    __param(1, (0, common_1.Body)('heroId')),
-    __param(2, (0, common_1.Body)('base64Photo')),
+    __param(1, (0, common_1.Body)('base64Photo')),
+    __param(2, (0, common_1.Body)('heroId')),
+    __param(3, (0, common_1.Body)('heroScores')),
     __metadata("design:type", Function),
-    __metadata("design:paramtypes", [String, String, String]),
+    __metadata("design:paramtypes", [String, String, String, Object]),
     __metadata("design:returntype", Promise)
 ], MashupController.prototype, "generateMashup", null);
 __decorate([
